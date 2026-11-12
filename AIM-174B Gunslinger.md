@@ -1,3 +1,8 @@
+---
+aliases:
+  - AIM-174B
+---
+
 
 https://en.wikipedia.org/wiki/AIM-174B_Gunslinger
 
@@ -9,6 +14,8 @@ A derivative of the RIM-147B Standard Extended Range Active Missile (ERAM) surfa
 Has been confirmed to be capable of being carried and launched ==only== by the [[FA-18 Super Hornet]].
 
 Range: 150–300 mi
+
+See concept [here](https://www.twz.com/sea/aim-174b-long-range-missile-packed-with-glide-munitions-teased-new-details-shared) of them being equipped with a number of [[Vektrex]] glide munitions for surface strike.
 
 
 

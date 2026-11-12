@@ -222,9 +222,105 @@
               "icon": "lucide-file",
               "title": "Field of Regard"
             }
+          },
+          {
+            "id": "cefa71176739841a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Group 1 UAS.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Group 1 UAS"
+            }
+          },
+          {
+            "id": "6f23132c0b443eba",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Vektrex.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Vektrex"
+            }
+          },
+          {
+            "id": "9b487f3ab3048a2c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "SM-6.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "SM-6"
+            }
+          },
+          {
+            "id": "09660514cb704940",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AIM-174B Gunslinger.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "AIM-174B Gunslinger"
+            }
           }
         ],
-        "currentTab": 8
+        "currentTab": 12
       }
     ],
     "direction": "vertical"
@@ -424,8 +520,22 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "32c03a61308eeaf6",
+  "active": "09660514cb704940",
   "lastOpenFiles": [
+    "SM-6.md",
+    "AIM-174B Gunslinger.md",
+    "_attachments/Pasted image 20261110142526.png",
+    "Vektrex.md",
+    "Group 1 UAS.md",
+    "_attachments/Pasted image 20261110141550.png",
+    "AEVEX.md",
+    "_attachments/Pasted image 20261110133422.png",
+    "_attachments/Pasted image 20261110133021.png",
+    "_attachments/Pasted image 20261110132932.png",
+    "_attachments/Pasted image 20261110130737.png",
+    "_attachments/Pasted image 20261110130458.png",
+    "_attachments/Pasted image 20261110130444.png",
+    "_attachments/Pasted image 20261110130238.png",
     "Field of Regard.md",
     "Ground Control Point.md",
     "Massed Modular Aircraft Program.md",
@@ -447,24 +557,10 @@
     "Saronic Technologies.md",
     "Fire Support Coordination Measure.md",
     "AGM-190 Black Arrow.md",
-    "Smack Technologies.md",
-    "Smack/Smackspace.md",
-    "Joint Integrated Fires Effects Center.md",
-    "Fifth-Generation Fighter.md",
-    "Space Data Network Program.md",
     "Smack/Projects/Neo4j Migration",
     "_attachments/Pasted image 20260831120310.png",
     "Smack/Projects/C2E Rewrite Project/Meetings",
     "Smack/Projects/C2E Rewrite Project",
-    "_attachments/Pasted image 20260827191827.png",
-    "_attachments/Pasted image 20260827145958.png",
-    "_attachments/Pasted image 20260827143118.png",
-    "_attachments/Pasted image 20260826141638.png",
-    "_attachments/Pasted image 20260826124227.png",
-    "_attachments/Pasted image 20260823172435.png",
-    "_attachments/Pasted image 20260823171916.png",
-    "_attachments/Pasted image 20260823171858.png",
-    "_attachments/Pasted image 20260823161411.png",
     "Smack/Projects",
     "Smack/Contracts",
     "Smack/KG Syncs",
