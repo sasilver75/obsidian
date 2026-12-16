@@ -15,6 +15,24 @@ Typically has five main sections ("SMEAC"):
 
 TLDR: The formal plan for carrying out an operation.
 
+According to FM 6-0, OPORD annexes are standardized from Annex A through Annex Z to keep the main five-paragraph order concise while assigning detailed functional plans.
+
+Each has a meaning and intended staff proponent (e.g. G/S-3, G/S-6, e.g.):
+- Annex A: Task ORganization
+- Annex B: Intelligence
+- Annex C: Operaetions
+- Annex D: Fires
+- Annex E: Protection
+- Annex F: Sustainment
+- Annex G: Engineer
+- Annex H: Signal
+- Annex I: Not Used
+- ...
+- Annex P: Host-Nation Support
+- ...
+- Annex W: Operational Contract Support
+- ...
+
 
 
 

@@ -253,7 +253,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Vektrex.md",
+                "file": "Deployment Order.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -268,16 +268,16 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Vektrex"
+              "title": "Deployment Order"
             }
           },
           {
-            "id": "9b487f3ab3048a2c",
+            "id": "89fa1119dd663ae9",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Community of Interest.md",
+                "file": "Preare to Deploy Order.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -292,16 +292,16 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Community of Interest"
+              "title": "Preare to Deploy Order"
             }
           },
           {
-            "id": "1e340b0b70d25b6a",
+            "id": "b2188022fda719ab",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Compartment.md",
+                "file": "Air Tasking Order.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -316,16 +316,16 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Compartment"
+              "title": "Air Tasking Order"
             }
           },
           {
-            "id": "2f449a60d7454bbf",
+            "id": "cc75245ff41ce588",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Typhon Mid-Range Capability.md",
+                "file": "Logistics Order.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -340,11 +340,35 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Typhon Mid-Range Capability"
+              "title": "Logistics Order"
+            }
+          },
+          {
+            "id": "75b70c92e6238843",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Movement Order.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Movement Order"
             }
           }
         ],
-        "currentTab": 12
+        "currentTab": 14
       }
     ],
     "direction": "vertical"
@@ -544,25 +568,37 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "1e340b0b70d25b6a",
+  "active": "75b70c92e6238843",
   "lastOpenFiles": [
-    "Intelligence Collection.md",
-    "Typhon Mid-Range Capability.md",
+    "Movement Order.md",
+    "Logistics Order.md",
+    "Air Tasking Order.md",
+    "Tasking Order.md",
+    "Preare to Deploy Order.md",
+    "Deployment Order.md",
+    "Vektrex.md",
     "Community of Interest.md",
     "Compartment.md",
+    "Operational Planning Team.md",
+    "Warning Order.md",
+    "Articles/How to explain gradient boosting (2019?) {Jeremy Howard, Terrence Parr}.md",
+    "Planning Order.md",
+    "Sensitive Compartmented Information.md",
+    "Classification Banner.md",
+    "TALENT KEYHOLE.md",
+    "Typhon Mid-Range Capability.md",
+    "HUMINT Control System.md",
+    "Alert Order.md",
+    "Operational Order.md",
+    "Execution Order.md",
+    "S2 Officer.md",
+    "Intelligence Collection.md",
     "AGM-184.md",
     "AGM-190 Black Arrow.md",
     "Naval Strike Missile.md",
     "_attachments/Pasted image 20261123144550.png",
-    "Navy-Marine Expeditionary Ship Interdiction System.md",
-    "Vektrex.md",
-    "Electronic Counter-Countermeasure.md",
-    "SM-6.md",
-    "AIM-174B Gunslinger.md",
     "_attachments/Pasted image 20261110142526.png",
-    "Group 1 UAS.md",
     "_attachments/Pasted image 20261110141550.png",
-    "AEVEX.md",
     "_attachments/Pasted image 20261110133422.png",
     "_attachments/Pasted image 20261110133021.png",
     "_attachments/Pasted image 20261110132932.png",
@@ -570,18 +606,6 @@
     "_attachments/Pasted image 20261110130458.png",
     "_attachments/Pasted image 20261110130444.png",
     "_attachments/Pasted image 20261110130238.png",
-    "Field of Regard.md",
-    "Ground Control Point.md",
-    "Massed Modular Aircraft Program.md",
-    "conflict-files-obsidian-git.md",
-    "United States Air Force.md",
-    "United States Army.md",
-    "Lockheed Martin.md",
-    "Electronic Order of Battle.md",
-    "Purpose-Built Attritable Systems Program.md",
-    "Proliferated Low Earth Orbit.md",
-    "Army Echelons.md",
-    "Battalion.md",
     "Smack/Projects/Neo4j Migration",
     "Smack/Projects/C2E Rewrite Project/Meetings",
     "Smack/Projects/C2E Rewrite Project",
