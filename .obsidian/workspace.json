@@ -277,7 +277,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AGM-184.md",
+                "file": "Community of Interest.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -292,7 +292,31 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "AGM-184"
+              "title": "Community of Interest"
+            }
+          },
+          {
+            "id": "1e340b0b70d25b6a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Compartment.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Compartment"
             }
           },
           {
@@ -320,7 +344,7 @@
             }
           }
         ],
-        "currentTab": 11
+        "currentTab": 12
       }
     ],
     "direction": "vertical"
@@ -520,12 +544,16 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "9b487f3ab3048a2c",
+  "active": "1e340b0b70d25b6a",
   "lastOpenFiles": [
+    "Intelligence Collection.md",
+    "Typhon Mid-Range Capability.md",
+    "Community of Interest.md",
+    "Compartment.md",
+    "AGM-184.md",
     "AGM-190 Black Arrow.md",
     "Naval Strike Missile.md",
     "_attachments/Pasted image 20261123144550.png",
-    "Typhon Mid-Range Capability.md",
     "Navy-Marine Expeditionary Ship Interdiction System.md",
     "Vektrex.md",
     "Electronic Counter-Countermeasure.md",
@@ -554,10 +582,6 @@
     "Proliferated Low Earth Orbit.md",
     "Army Echelons.md",
     "Battalion.md",
-    "Brigade Support Area.md",
-    "Vectis.md",
-    "JP 3-60 Joint Targeting.md",
-    "Commercial Off The Shelf.md",
     "Smack/Projects/Neo4j Migration",
     "Smack/Projects/C2E Rewrite Project/Meetings",
     "Smack/Projects/C2E Rewrite Project",
