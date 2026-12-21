@@ -1,6 +1,6 @@
 ---
 aliases:
-  - AvTEG
+  - AVTEG
 ---
 A secretive, invite-only staff organization within [[Joint Special Operations Command|JSOC]] studying aviation needs, sourcing specialized aircraft, and developing and testing new, covert aviation-based technologies for special missions units.
 
