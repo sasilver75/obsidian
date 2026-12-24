@@ -325,7 +325,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "66th Air Operations Squadron.md",
+                "file": "Terrain Contour Matching.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -340,7 +340,151 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "66th Air Operations Squadron"
+              "title": "Terrain Contour Matching"
+            }
+          },
+          {
+            "id": "4dfceccb09cde408",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Forward Operating Base.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Forward Operating Base"
+            }
+          },
+          {
+            "id": "b4479ed6493da3b9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Combat Outpost.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Combat Outpost"
+            }
+          },
+          {
+            "id": "aa734874e1d50913",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Observation Post.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Observation Post"
+            }
+          },
+          {
+            "id": "82b8484b4748aecb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Combat Outpost.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Combat Outpost"
+            }
+          },
+          {
+            "id": "f6b85d3a23203c39",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Observation Post.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Observation Post"
+            }
+          },
+          {
+            "id": "578c56aa18698cba",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Combined Arms.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Combined Arms"
             }
           },
           {
@@ -368,7 +512,7 @@
             }
           }
         ],
-        "currentTab": 13
+        "currentTab": 16
       }
     ],
     "direction": "vertical"
@@ -568,10 +712,19 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "cc75245ff41ce588",
+  "active": "aa734874e1d50913",
   "lastOpenFiles": [
-    "427th Special Operations Squadron.md",
+    "Patrol Base.md",
+    "Combat Outpost.md",
+    "Fire Support Base.md",
+    "Forward Operating Base.md",
+    "Observation Post.md",
+    "Terrain Contour Matching.md",
+    "Ground-Launched Cruise Missile.md",
+    "Strike Package.md",
+    "Combined Arms.md",
     "66th Air Operations Squadron.md",
+    "427th Special Operations Squadron.md",
     "Logistics Order.md",
     "Joint Aviation Tactics & Evaluation Group.md",
     "Low Probability of Detection.md",
@@ -587,15 +740,6 @@
     "Preare to Deploy Order.md",
     "Deployment Order.md",
     "Vektrex.md",
-    "Community of Interest.md",
-    "Compartment.md",
-    "Operational Planning Team.md",
-    "Warning Order.md",
-    "Articles/How to explain gradient boosting (2019?) {Jeremy Howard, Terrence Parr}.md",
-    "Planning Order.md",
-    "Sensitive Compartmented Information.md",
-    "Classification Banner.md",
-    "TALENT KEYHOLE.md",
     "_attachments/Pasted image 20261123144550.png",
     "_attachments/Pasted image 20261110142526.png",
     "_attachments/Pasted image 20261110141550.png",

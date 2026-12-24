@@ -3,6 +3,7 @@ aliases:
   - TERCOM
   - TERCOM-Aided Inertial Navigation System
   - TAINS
+  - Terrain Guidance
 ---
 References:
 - [Video: Mscope: How Missiles Work (Engines, Guidance, Warheads, and History)](https://www.youtube.com/watch?v=_ahR6LqnyYg)
