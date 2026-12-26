@@ -50,7 +50,7 @@ Terms:
 - [[Proportional-Integral-Derivative Controller]] (PID Controller): A feedback controller that uses proportional, integral, and derivative terms to reduce error between desired and measured state.
 - [[Servo Motor]]: A motor with control electronics and feedback used to move to commanded positions.
 - [[Video Transmitter]] (VTX): A transmitter that sends onboard camera video from the drone to a receiver or goggles.
-- [[Video receiver]] (VRX): A receiver that accepts the video signal transmitted from a drone.
+- [[Video Receiver]] (VRX): A receiver that accepts the video signal transmitted from a drone.
 - [[Ground Control Station]]/System (GCS): A ground-based interface used to plan missions, monitor telemetry, and control or supervise a UAS.
 - [[ArduPilot]]: An open-source autopilot software stack used for multirotors, fixed-wing aircraft, rovers, boats, and other vehicles.
 - [[PX4]]: An open-source autopilot software stack used for drones and robotic vehicles. Research/commercial/autonomy stack, [[Pixhawk]] ecosystem, [[Robot Operating System|ROS]]-like integration, industrial workflows.
