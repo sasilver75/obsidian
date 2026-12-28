@@ -397,10 +397,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Universal Asynchronous Receiver-Transmitter.md",
+                "file": "Micro Air Vehicle Link.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -412,7 +414,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Universal Asynchronous Receiver-Transmitter"
+              "title": "Micro Air Vehicle Link"
             }
           },
           {
@@ -714,6 +716,7 @@
   },
   "active": "aa734874e1d50913",
   "lastOpenFiles": [
+    "Universal Asynchronous Receiver-Transmitter.md",
     "Roles of Care.md",
     "Classification Banner.md",
     "Drone (Index).md",
@@ -739,7 +742,6 @@
     "Air Tasking Order.md",
     "Emission Control.md",
     "Digital Terrain Elevation Data.md",
-    "Exercise Talisman Saber.md",
     "_attachments/Pasted image 20261123144550.png",
     "_attachments/Pasted image 20261110142526.png",
     "_attachments/Pasted image 20261110141550.png",
