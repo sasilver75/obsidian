@@ -418,6 +418,84 @@
             }
           },
           {
+            "id": "9abd4ccfeee67a86",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Ship Control Number.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Ship Control Number"
+            }
+          },
+          {
+            "id": "bb956aeba8638083",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Automatic Identification System.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Automatic Identification System"
+            }
+          },
+          {
+            "id": "8253c289bb1f8530",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Hull Classification Symbol.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Hull Classification Symbol"
+            }
+          },
+          {
             "id": "82b8484b4748aecb",
             "type": "leaf",
             "state": {
@@ -514,7 +592,7 @@
             }
           }
         ],
-        "currentTab": 16
+        "currentTab": 17
       }
     ],
     "direction": "vertical"
@@ -714,8 +792,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "aa734874e1d50913",
+  "active": "9abd4ccfeee67a86",
   "lastOpenFiles": [
+    "Automatic Identification System.md",
+    "Ship Control Number.md",
+    "Hull Classification Symbol.md",
+    "Micro Air Vehicle Link.md",
     "Universal Asynchronous Receiver-Transmitter.md",
     "Roles of Care.md",
     "Classification Banner.md",
@@ -738,10 +820,6 @@
     "Joint Aviation Tactics & Evaluation Group.md",
     "Low Probability of Detection.md",
     "Spectrogram.md",
-    "Collaborative Combat Aircraft Program.md",
-    "Air Tasking Order.md",
-    "Emission Control.md",
-    "Digital Terrain Elevation Data.md",
     "_attachments/Pasted image 20261123144550.png",
     "_attachments/Pasted image 20261110142526.png",
     "_attachments/Pasted image 20261110141550.png",
