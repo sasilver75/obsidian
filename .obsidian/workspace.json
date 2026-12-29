@@ -444,6 +444,32 @@
             }
           },
           {
+            "id": "98404243c6766fab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mobile-Low, Slow, Small Unmanned Aircraft Integrated Defeat System.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Mobile-Low, Slow, Small Unmanned Aircraft Integrated Defeat System"
+            }
+          },
+          {
             "id": "bb956aeba8638083",
             "type": "leaf",
             "state": {
@@ -592,7 +618,7 @@
             }
           }
         ],
-        "currentTab": 17
+        "currentTab": 18
       }
     ],
     "direction": "vertical"
@@ -792,10 +818,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "9abd4ccfeee67a86",
+  "active": "98404243c6766fab",
   "lastOpenFiles": [
-    "Automatic Identification System.md",
+    "High Side.md",
+    "Mobile-Low, Slow, Small Unmanned Aircraft Integrated Defeat System.md",
     "Ship Control Number.md",
+    "Automatic Identification System.md",
     "Hull Classification Symbol.md",
     "Micro Air Vehicle Link.md",
     "Universal Asynchronous Receiver-Transmitter.md",
@@ -818,8 +846,6 @@
     "427th Special Operations Squadron.md",
     "Logistics Order.md",
     "Joint Aviation Tactics & Evaluation Group.md",
-    "Low Probability of Detection.md",
-    "Spectrogram.md",
     "_attachments/Pasted image 20261123144550.png",
     "_attachments/Pasted image 20261110142526.png",
     "_attachments/Pasted image 20261110141550.png",
